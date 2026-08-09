@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dev-app-2f1e1",
+          "appId": "1:909908614548:android:c636182f149d95bd2c8381",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dev-app-2f1e1",
+          "configurations": {
+            "android": "1:909908614548:android:c636182f149d95bd2c8381",
+            "web": "1:909908614548:web:e7e4599ce552ac0f2c8381"
+          }
+        }
+      }
+    }
+  }
+}
